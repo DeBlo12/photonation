@@ -8,6 +8,14 @@ changes to CI alone are not released.
 
 ## [Unreleased]
 
+## 0.27.1 - 2026-12-05
+
+### Fixed
+
+- Dependencies: url 2.5.9, which fixes a stack overflow on nested `blob:` URLs
+  (RUSTSEC-2026-0592; it reaches Photonation only through eframe's link
+  opener), and pin-project-lite 0.2.19 in place of the yanked 0.2.17.
+
 ## 0.27.0 - 2026-11-16
 
 ### Added
